@@ -1,6 +1,7 @@
-package org.parkinglot.internshipapp.entities;
+package com.internshipapp.entities;
 
 import jakarta.persistence.*;
+
 import java.time.LocalDateTime;
 
 @Entity
