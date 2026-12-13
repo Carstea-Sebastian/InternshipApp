@@ -11,7 +11,7 @@ repositories {
 }
 
 ext {
-    junitVersion = '5.13.2'
+    junitVersion = '5.10.2'
 }
 
 sourceCompatibility = '21'
@@ -22,10 +22,20 @@ tasks.withType(JavaCompile) {
 }
 
 dependencies {
-    compileOnly('jakarta.platform:jakarta.jakartaee-api:11.0.0')
+    compileOnly('jakarta.platform:jakarta.jakartaee-api:10.0.0')
+
+    implementation 'org.apache.poi:poi:5.2.3'
+    implementation 'org.apache.poi:poi-ooxml:5.2.3'
 
     testImplementation("org.junit.jupiter:junit-jupiter-api:${junitVersion}")
     testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:${junitVersion}")
+    // Standard Tag Library API
+    implementation 'jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.0'
+
+    // Glassfish implementation (this is the part that usually goes missing)
+    implementation 'org.glassfish.web:jakarta.servlet.jsp.jstl:3.0.1'
+    //BCrypt
+    implementation 'org.mindrot:jbcrypt:0.4'
 }
 
 test {

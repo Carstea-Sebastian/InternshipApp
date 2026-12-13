@@ -1,15 +1,13 @@
-.gradle
+### Gradle ###
+.gradle/
 build/
-!gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
-.kotlin
+.kotlin/
 
 ### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
+.idea/
+gradle/wrapper/
 *.iws
 *.iml
 *.ipr
@@ -22,7 +20,7 @@ out/
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
 .sts4-cache
 bin/
@@ -39,8 +37,14 @@ bin/
 ### VS Code ###
 .vscode/
 
-### Mac OS ###
+### OS ###
 .DS_Store
+Thumbs.db
+Desktop.ini
 
-/gradle/
-/.idea/
+.env
+.env.*
+*.log
+*.war
+*.ear
+application-local.properties
